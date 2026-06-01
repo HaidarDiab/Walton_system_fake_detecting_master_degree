@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Optional: exclude large model/data artifacts
+artifacts/
+*.pkl
+*.h5
+*.pt
+*.pth
